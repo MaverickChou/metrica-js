@@ -6,6 +6,12 @@ A dependency-free JavaScript econometrics core extracted from 小M经算. Run or
 
 ## Quick start / 快速运行
 
+[打开网页版 · Launch the web app](https://maverickchou.github.io/metrica-js/)
+
+在网页中点「载入教学示例」，选择 OLS 或 2SLS 后运行回归。也可以直接粘贴带表头的 Excel 区域或 CSV。数据在浏览器内计算。下载仓库后，直接打开 `web/index.html` 即可离线使用。
+
+Load the example or paste a spreadsheet with headers. Select a model and variable roles to fit it in your browser. Open `web/index.html` locally for offline use. After editing the core modules, regenerate the browser bundle with `node scripts/build-web.js`.
+
 From the repository root, using Node.js 18 or later / 在仓库根目录使用 Node.js 18 或更高版本运行：
 
 ```sh
