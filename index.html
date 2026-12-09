@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小M经算 · 回归工作台</title>
+<link rel="stylesheet" href="style.css">
+<header><b>小M经算</b><a href="https://github.com/MaverickChou/metrica-js">MetricaJS ↗</a></header>
+<main><h1>回归工作台</h1><p>粘贴含表头的 Excel 区域或 CSV，在浏览器本地完成估计。</p>
+<section><h2>数据</h2><label for="data">第一行为变量名，每行一条观测</label>
+<textarea id="data" rows="7" placeholder="y,x,z"></textarea>
+<div class="actions"><button id="example">载入教学示例</button><button id="read">读取数据</button></div></section>
+<section id="model" hidden><h2>模型设定</h2>
+<label>估计方法 <select id="method"><option value="ols">普通最小二乘 OLS</option><option value="iv">工具变量 2SLS</option></select></label>
+<label>标准误 <select id="se"><option value="normal">常规</option><option value="robust">异方差稳健</option></select></label>
+<div id="roles"></div><button class="primary" id="run">运行回归</button></section>
+<p role="status" id="status"></p>
+<section id="result" hidden><h2>估计结果</h2><p id="summary"></p>
+<div class="scroll"><table><thead><tr><th>变量</th><th>系数</th><th>标准误</th><th>p 值</th></tr></thead><tbody id="rows"></tbody></table></div></section></main>
+<script src="core.js"></script><script src="app.js"></script>
+</html>
